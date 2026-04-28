@@ -1,0 +1,23 @@
+# Build output
+build/
+*.exe
+*.elf
+*.bin
+*.hex
+*.map
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Server runtime data
+server/sensors.db
+
+# IDE / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
