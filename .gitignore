@@ -16,6 +16,9 @@ venv/
 # Server runtime data
 server/sensors.db
 
+# Claude Code internals
+.claude/
+
 # IDE / OS
 .vscode/
 *.swp
